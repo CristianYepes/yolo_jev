@@ -29,7 +29,8 @@
   },
   "jev": {
     "model": "typesafe/jev-1.14",
-    "base_url": "https://openrouter.ai/api",
+    "decisions_url": "https://openrouter.ai/api/alpha/decisions",
+    "route_note": "Through OpenRouter, images reach Jev only on the Decisions API. Its System One API, the one the TypeSafe SDK uses, refuses the SDK's multipart upload and drops base64 assets: 324 input tokens with the image, 327 without (2026-10-16).",
     "headers": {
       "TypeSafe-Danger-Zone-Images": "true"
     },
