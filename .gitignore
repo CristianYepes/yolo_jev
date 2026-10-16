@@ -1,0 +1,12 @@
+# the environment and the YOLO weights: `uv sync` and Ultralytics bring them back
+.venv/
+*.pt
+__pycache__/
+.ipynb_checkpoints/
+# the frames and the videos show footage that is not ours: the notebook downloads it from TypeLLM's repo
+data/frames/
+data/*.zip
+output/
+# a key file never goes into the repo
+.env
+*.env

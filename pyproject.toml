@@ -1,0 +1,12 @@
+[project]
+name = "yolo-jev"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "nbclient>=0.11.0",
+    "nbformat>=5.11.1",
+    "pillow>=12.3.0",
+    "typesafe-sdk==0.7.5",
+    "ultralytics==8.4.178",
+]
