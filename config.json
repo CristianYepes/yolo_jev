@@ -1,5 +1,5 @@
 {
-  "about": "Everything the test decides is fixed here, before it runs: what YOLO looks for, the rule built on YOLO's boxes, and what Jev is asked. The notebook records this file's sha256 with every result.",
+  "about": "Everything the test decides is fixed here, before it runs: what YOLO looks for, the rule built on YOLO's boxes, and what Jev is asked. Each result records the sha256 of the parts of this file it depends on.",
   "frames": {
     "zip_url": "https://raw.githubusercontent.com/TypeLLM/TypeLLM/main/examples/notebooks/data/car_show_frames.zip",
     "folder": "data/frames",
@@ -48,16 +48,31 @@
     "in_air_if_noul_at_least": 0.5,
     "budget_usd": 0.05
   },
+  "jev_names": {
+    "what": "Jev names each box: the boxes of yolo_model and Jev's own box for the car in the air, each cropped from the frame and asked as a Choice, all the boxes of a frame in one request. Code first drops a box mostly covered by one already kept: YOLO boxes the truck twice, as bus and as truck.",
+    "yolo_model": "yolo26n.pt",
+    "merge_if_covered_at_least": 0.7,
+    "margin": 0.15,
+    "min_side": 280,
+    "instructions": "What is in {box}, a crop of one frame of a video of a car show?",
+    "criteria": {
+      "car": "a car, built to carry a few people",
+      "truck": "a truck, built to carry goods",
+      "bus": "a bus, built to carry many people",
+      "motorcycle": "a motorcycle",
+      "not a vehicle": "no vehicle, or too little of one to tell what it is"
+    },
+    "budget_usd": 0.02
+  },
   "video": {
     "fps": 4,
-    "yolo_model": "yolo26n.pt",
     "yolo_part": {
       "output": "output/1_yolo.mp4",
-      "what": "YOLO alone: every box with the class it gives, mistakes included."
+      "what": "YOLO alone (jev_names.yolo_model): every box with the class it gives, mistakes included."
     },
     "jev_part": {
       "output": "output/2_yolo_and_jev.mp4",
-      "what": "YOLO's vehicles on the ground, and Jev's box for the car in the air."
+      "what": "YOLO's boxes with the name Jev gives each, and Jev's box for the car in the air."
     }
   }
 }

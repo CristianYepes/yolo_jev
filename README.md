@@ -2,7 +2,8 @@
 
 One notebook, [`yolo_vs_jev.ipynb`](yolo_vs_jev.ipynb): YOLO26 and Jev 1.14 on the 34 frames of TypeLLM's cookbook
 [Locate every vehicle in a video](https://typellm.ai/cookbook/locate-vehicles-in-a-video), where a car rises from a car
-show, turns over and flies out of the picture. The question: is there a car in the air, and where?
+show, turns over and flies out of the picture. Two questions: is there a car in the air, and where? And what is each
+vehicle YOLO finds?
 
 | | car in the air found | false alarms | speed | cost |
 |---|---|---|---|---|
@@ -12,10 +13,18 @@ show, turns over and flies out of the picture. The question: is there a car in t
 | TypeLLM (its own published run) | 16 of 19 | 0 of 15 | not published | about $0.0001 a frame |
 | Jev 1.14 | 17 of 19 | 0 of 15 | median 520 ms a frame | $0.000165 a frame |
 
+| what YOLO26n boxes | YOLO26n calls it | Jev 1.14 calls it |
+|---|---|---|
+| the truck | bus, in all 34 frames | truck, in 34 of 34 |
+| the Cybertruck, a pickup | car | truck, in 30 of 34 |
+| the three cars | car | car, in 102 of 102 boxes |
+| the car in the air | person once, bird once | car in 12 of 17 crops, truck in 4, not a vehicle in 1 |
+
 The truth (`data/truth.json`) is a label by eye for each frame. YOLO counts as finding the car when it gives a box it calls
-a vehicle that ends above the parked row. Jev is asked a Noul (is there a car in the air?) and a Box (where is it?).
-Everything the test decides is fixed in [`config.json`](config.json), and every result carries its sha256. One run, one
-clip: read the limits at the end of the notebook.
+a vehicle that ends above the parked row. Jev is asked a Noul (is there a car in the air?) and a Box (where is it?); then
+each box is cropped from the frame and Jev is asked a Choice, what is in it, all the boxes of a frame in one request
+($0.000141 a frame). Everything the test decides is fixed in [`config.json`](config.json), and every result carries the
+sha256 of the parts of it that it depends on. One run, one clip: read the limits at the end of the notebook.
 
 ## Run it
 
@@ -23,9 +32,9 @@ clip: read the limits at the end of the notebook.
 uv sync
 ```
 
-Open the notebook with the `.venv` kernel (VS Code or Jupyter). The YOLO part is free. The Jev part is paid (about $0.006
-for the 34 frames) and reads `OPENROUTER_API_KEY` from the environment; its answers are saved in `results/jev.json`, so a
-run without a key replays them instead of calling Jev.
+Open the notebook with the `.venv` kernel (VS Code or Jupyter). The YOLO part is free. The Jev parts are paid (about $0.01
+for the 34 frames) and read `OPENROUTER_API_KEY` from the environment; their answers are saved in `results/jev.json` and
+`results/jev_names.json`, so a run without a key replays them instead of calling Jev.
 
 ## One trap
 

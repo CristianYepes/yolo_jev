@@ -1,5 +1,5 @@
 {
- "config_sha256": "4ecfd9bb4191",
+ "config_sha256": "b106b83cc9fc",
  "frames": {
   "f001.jpg": {
    "model": "typesafe/jev-1.14-20261014",
