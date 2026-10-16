@@ -15,7 +15,7 @@ vehicle YOLO finds?
 
 | what YOLO26n boxes | YOLO26n calls it | Jev 1.14 calls it |
 |---|---|---|
-| the truck | bus, in all 34 frames | truck, in 34 of 34 |
+| the truck | bus in 31 frames and truck in 3, by its most confident box (in 11 it boxes it as both) | truck, in 34 of 34 |
 | the Cybertruck, a pickup | car | truck, in 30 of 34 |
 | the three cars | car | car, in 102 of 102 boxes |
 | the car in the air | person once, bird once | car in 12 of 17 crops, truck in 4, not a vehicle in 1 |

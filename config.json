@@ -68,7 +68,7 @@
     "fps": 4,
     "yolo_part": {
       "output": "output/1_yolo.mp4",
-      "what": "YOLO alone (jev_names.yolo_model): every box with the class it gives, mistakes included."
+      "what": "YOLO alone (jev_names.yolo_model): the class it gives each box, mistakes included; one box for each thing, its most confident, as in the second clip."
     },
     "jev_part": {
       "output": "output/2_yolo_and_jev.mp4",
