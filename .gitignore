@@ -6,9 +6,9 @@ __pycache__/
 # the frames and the videos show footage that is not ours: the notebook downloads it from TypeLLM's repo
 data/frames/
 data/*.zip
+output/
 # the music is Pixabay's: its license does not allow sharing it on its own
 data/*.mp3
-output/
 # a key file never goes into the repo
 .env
 *.env

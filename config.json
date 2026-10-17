@@ -84,8 +84,10 @@
         "track": "Upbeat Background Music, by prettyjohn1",
         "source": "https://pixabay.com/music/electronic-upbeat-upbeat-background-music-494561/",
         "license": "Pixabay Content License: free to use, no credit needed, not registered with Content ID. It may not be shared on its own, so it is not in this repo: download it from the source into the file above.",
-        "start_seconds": 0,
-        "fade_seconds": 1.5
+        "start_seconds": 0.533,
+        "start_why": "The track's downbeat at 9.04 s then lands on the cut to Jev, at 8.5 s (Palmier's beat detection: 69.8 bpm).",
+        "fade_in_seconds": 0.2,
+        "fade_out_seconds": 1.5
       }
     }
   }
