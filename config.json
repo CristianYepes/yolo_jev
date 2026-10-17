@@ -77,7 +77,15 @@
     "final": {
       "output": "output/yolo_vs_jev.mp4",
       "fps": 30,
-      "what": "The YOLO clip, then the Jev clip: the video to post (LinkedIn takes 10 to 60 frames a second)."
+      "what": "The YOLO clip, then the Jev clip: the video to post (LinkedIn takes 10 to 60 frames a second).",
+      "music": {
+        "file": "data/music.mp3",
+        "track": "Upbeat Background Music, by prettyjohn1",
+        "source": "https://pixabay.com/music/electronic-upbeat-upbeat-background-music-494561/",
+        "license": "Pixabay Content License: free to use, no credit needed, not registered with Content ID. It may not be shared on its own, so it is not in this repo: download it from the source into the file above.",
+        "start_seconds": 0,
+        "fade_seconds": 1.5
+      }
     }
   }
 }
