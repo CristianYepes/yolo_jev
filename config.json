@@ -69,7 +69,9 @@
     "fps": 4,
     "yolo_part": {
       "output": "output/1_yolo.mp4",
-      "what": "YOLO alone (jev_names.yolo_model): the class it gives each box, mistakes included; one box for each thing, its most confident, as in the second clip."
+      "what": "YOLO alone (jev_names.yolo_model): the class it gives each box, mistakes included; one box for each thing, its most confident, as in the second clip.",
+      "pause_on_sky_box_seconds": 2,
+      "pause_why": "YOLO26n boxes the car in the air in 2 of 34 frames, as a person (14.62 s) and as a bird (15.12 s); each shows for a quarter of a second, too short to read, so the clip holds it."
     },
     "jev_part": {
       "output": "output/2_yolo_and_jev.mp4",
@@ -84,11 +86,13 @@
         "track": "Upbeat Background Music, by prettyjohn1",
         "source": "https://pixabay.com/music/electronic-upbeat-upbeat-background-music-494561/",
         "license": "Pixabay Content License: free to use, no credit needed, not registered with Content ID. It may not be shared on its own, so it is not in this repo: download it from the source into the file above.",
-        "start_seconds": 0.533,
-        "start_why": "The track's downbeat at 9.04 s then lands on the cut to Jev, at 8.5 s (Palmier's beat detection: 69.8 bpm).",
+        "start_seconds": 1.667,
+        "start_why": "The track's downbeat at 14.18 s then lands on the cut to Jev, at 12.5 s once the YOLO clip has paused twice (Palmier's beat detection: 69.8 bpm).",
         "fade_in_seconds": 0.2,
         "fade_out_seconds": 1.5
-      }
+      },
+      "fade_between_clips_seconds": 0.5,
+      "fade_out_at_end_seconds": 1.5
     }
   }
 }
