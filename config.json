@@ -73,6 +73,11 @@
     "jev_part": {
       "output": "output/2_yolo_and_jev.mp4",
       "what": "YOLO's boxes with the name Jev gives each, and Jev's box for the car in the air."
+    },
+    "final": {
+      "output": "output/yolo_vs_jev.mp4",
+      "fps": 30,
+      "what": "The YOLO clip, then the Jev clip: the video to post (LinkedIn takes 10 to 60 frames a second)."
     }
   }
 }

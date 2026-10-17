@@ -32,7 +32,8 @@ sha256 of the parts of it that it depends on. One run, one clip: read the limits
 uv sync
 ```
 
-Open the notebook with the `.venv` kernel (VS Code or Jupyter). The YOLO part is free. The Jev parts are paid (about $0.01
+The videos need [ffmpeg](https://ffmpeg.org) on the `PATH`. Open the notebook with the `.venv` kernel (VS Code or Jupyter);
+it ends by writing `output/yolo_vs_jev.mp4`, the YOLO clip and then the Jev clip, 17 s at 30 fps, without sound. The YOLO part is free. The Jev parts are paid (about $0.01
 for the 34 frames) and read `OPENROUTER_API_KEY` from the environment; their answers are saved in `results/jev.json` and
 `results/jev_names.json`, so a run without a key replays them instead of calling Jev.
 
