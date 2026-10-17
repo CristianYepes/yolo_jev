@@ -75,7 +75,9 @@
     },
     "jev_part": {
       "output": "output/2_yolo_and_jev.mp4",
-      "what": "YOLO's boxes with the name Jev gives each, and Jev's box for the car in the air."
+      "what": "YOLO's boxes with the name Jev gives each, and Jev's box for the car in the air.",
+      "pause_over_truck_seconds": 2,
+      "pause_why": "The frame where Jev's box for the car in the air is centred over the box Jev calls a truck (14.38 s): the moment of the flight, held so it can be seen."
     },
     "final": {
       "output": "output/yolo_vs_jev.mp4",

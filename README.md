@@ -37,8 +37,9 @@ Jupyter). The YOLO part is free. The Jev parts are paid (about $0.01 for the 34 
 from the environment; their answers are saved in `results/jev.json` and `results/jev_names.json`, so a run without a key
 replays them instead of calling Jev.
 
-It ends by writing `output/yolo_vs_jev.mp4`: the YOLO clip, which pauses 2 s on its "person" and its "bird", and
-then the Jev clip, with a fade to black between them and at the end, 21 s at 30 fps. The music is not in the
+It ends by writing `output/yolo_vs_jev.mp4`: the YOLO clip, which pauses 2 s on its "person" and its "bird", then
+the Jev clip, which pauses 2 s with the car in the air right over the truck, with a fade to black between them and at
+the end, 23 s at 30 fps. The music is not in the
 repo, as its license does not allow sharing it on its own: download the track named in `config.json` into
 `data/music.mp3` and the video gets it; without it, the video has no sound.
 
