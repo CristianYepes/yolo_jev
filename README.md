@@ -49,7 +49,9 @@ Through OpenRouter, images reach Jev only on the Decisions API (`/api/alpha/deci
 TypeSafe SDK uses, refuses the SDK's multipart upload and drops base64 assets without an error: the answer comes back, but
 Jev never saw the image (324 input tokens with it, 327 without).
 
-## Credits
+## Credits and license
 
 The frames are from TypeLLM's repository and are not included here: the notebook downloads them. YOLO26 is Ultralytics'
 (AGPL-3.0). Jev is TypeSafe AI's decision model, called through OpenRouter.
+
+The notebook's own code is under the MIT license ([`LICENSE`](LICENSE)); YOLO26 keeps its own AGPL-3.0 license.
