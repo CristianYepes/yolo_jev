@@ -1,11 +1,11 @@
 {
- "config_sha256": "6dde725943c0",
+ "config_sha256": "38983185b1d9",
  "frames": {
   "f001.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 555,
-   "input_tokens": 2999,
-   "cost_usd": 0.000125958,
+   "latency_ms": 941,
+   "input_tokens": 3070,
+   "cost_usd": 0.00012894,
    "boxes": [
     {
      "from": "yolo",
@@ -18,7 +18,7 @@
       0.9365
      ],
      "name": "car",
-     "confidence": 0.97
+     "confidence": 0.95
     },
     {
      "from": "yolo",
@@ -56,8 +56,8 @@
       0.7044,
       0.9235
      ],
-     "name": "truck",
-     "confidence": 0.51
+     "name": "car",
+     "confidence": 0.75
     },
     {
      "from": "yolo",
@@ -76,9 +76,9 @@
   },
   "f002.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 382,
-   "input_tokens": 3015,
-   "cost_usd": 0.00012663,
+   "latency_ms": 458,
+   "input_tokens": 3094,
+   "cost_usd": 0.000129948,
    "boxes": [
     {
      "from": "yolo",
@@ -91,7 +91,7 @@
       0.9366
      ],
      "name": "car",
-     "confidence": 0.96
+     "confidence": 0.95
     },
     {
      "from": "yolo",
@@ -117,7 +117,7 @@
       0.927
      ],
      "name": "car",
-     "confidence": 0.99
+     "confidence": 0.97
     },
     {
      "from": "yolo",
@@ -129,8 +129,8 @@
       0.7039,
       0.9229
      ],
-     "name": "truck",
-     "confidence": 0.65
+     "name": "car",
+     "confidence": 0.62
     },
     {
      "from": "yolo",
@@ -143,15 +143,15 @@
       0.9131
      ],
      "name": "truck",
-     "confidence": 0.96
+     "confidence": 0.97
     }
    ]
   },
   "f003.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 361,
-   "input_tokens": 2989,
-   "cost_usd": 0.000125538,
+   "latency_ms": 418,
+   "input_tokens": 3067,
+   "cost_usd": 0.000128814,
    "boxes": [
     {
      "from": "yolo",
@@ -164,7 +164,7 @@
       0.9367
      ],
      "name": "car",
-     "confidence": 0.99
+     "confidence": 0.97
     },
     {
      "from": "yolo",
@@ -177,7 +177,7 @@
       0.9295
      ],
      "name": "car",
-     "confidence": 0.96
+     "confidence": 0.97
     },
     {
      "from": "yolo",
@@ -202,8 +202,8 @@
       0.704,
       0.9244
      ],
-     "name": "truck",
-     "confidence": 0.64
+     "name": "car",
+     "confidence": 0.91
     },
     {
      "from": "yolo",
@@ -222,9 +222,9 @@
   },
   "f004.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 552,
-   "input_tokens": 3010,
-   "cost_usd": 0.00012642,
+   "latency_ms": 344,
+   "input_tokens": 3084,
+   "cost_usd": 0.000129528,
    "boxes": [
     {
      "from": "yolo",
@@ -263,7 +263,7 @@
       0.9276
      ],
      "name": "car",
-     "confidence": 0.97
+     "confidence": 0.96
     },
     {
      "from": "yolo",
@@ -276,7 +276,7 @@
       0.9226
      ],
      "name": "car",
-     "confidence": 0.52
+     "confidence": 0.94
     },
     {
      "from": "yolo",
@@ -295,9 +295,9 @@
   },
   "f005.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 377,
-   "input_tokens": 2989,
-   "cost_usd": 0.000125538,
+   "latency_ms": 458,
+   "input_tokens": 3066,
+   "cost_usd": 0.000128772,
    "boxes": [
     {
      "from": "yolo",
@@ -310,7 +310,7 @@
       0.9364
      ],
      "name": "car",
-     "confidence": 0.99
+     "confidence": 0.97
     },
     {
      "from": "yolo",
@@ -336,7 +336,7 @@
       0.9279
      ],
      "name": "car",
-     "confidence": 0.94
+     "confidence": 0.96
     },
     {
      "from": "yolo",
@@ -349,7 +349,7 @@
       0.9211
      ],
      "name": "car",
-     "confidence": 0.61
+     "confidence": 0.94
     },
     {
      "from": "yolo",
@@ -362,15 +362,15 @@
       0.9136
      ],
      "name": "truck",
-     "confidence": 0.97
+     "confidence": 0.99
     }
    ]
   },
   "f006.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 449,
-   "input_tokens": 3016,
-   "cost_usd": 0.000126672,
+   "latency_ms": 318,
+   "input_tokens": 3088,
+   "cost_usd": 0.000129696,
    "boxes": [
     {
      "from": "yolo",
@@ -409,7 +409,7 @@
       0.9272
      ],
      "name": "car",
-     "confidence": 0.97
+     "confidence": 0.99
     },
     {
      "from": "yolo",
@@ -421,8 +421,8 @@
       0.7043,
       0.9206
      ],
-     "name": "truck",
-     "confidence": 0.59
+     "name": "car",
+     "confidence": 0.91
     },
     {
      "from": "yolo",
@@ -441,9 +441,9 @@
   },
   "f007.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 431,
-   "input_tokens": 3013,
-   "cost_usd": 0.000126546,
+   "latency_ms": 423,
+   "input_tokens": 3087,
+   "cost_usd": 0.000129654,
    "boxes": [
     {
      "from": "yolo",
@@ -456,7 +456,7 @@
       0.9358
      ],
      "name": "car",
-     "confidence": 0.96
+     "confidence": 0.94
     },
     {
      "from": "yolo",
@@ -494,8 +494,8 @@
       0.7042,
       0.9186
      ],
-     "name": "truck",
-     "confidence": 0.42
+     "name": "car",
+     "confidence": 0.62
     },
     {
      "from": "yolo",
@@ -514,9 +514,9 @@
   },
   "f008.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 403,
-   "input_tokens": 3012,
-   "cost_usd": 0.000126504,
+   "latency_ms": 465,
+   "input_tokens": 3098,
+   "cost_usd": 0.000130116,
    "boxes": [
     {
      "from": "yolo",
@@ -529,7 +529,7 @@
       0.9364
      ],
      "name": "car",
-     "confidence": 0.97
+     "confidence": 0.99
     },
     {
      "from": "yolo",
@@ -555,7 +555,7 @@
       0.927
      ],
      "name": "car",
-     "confidence": 0.97
+     "confidence": 0.99
     },
     {
      "from": "yolo",
@@ -568,7 +568,7 @@
       0.9192
      ],
      "name": "car",
-     "confidence": 0.42
+     "confidence": 0.94
     },
     {
      "from": "yolo",
@@ -587,9 +587,9 @@
   },
   "f009.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 365,
-   "input_tokens": 3013,
-   "cost_usd": 0.000126546,
+   "latency_ms": 374,
+   "input_tokens": 3085,
+   "cost_usd": 0.00012957,
    "boxes": [
     {
      "from": "yolo",
@@ -602,7 +602,7 @@
       0.936
      ],
      "name": "car",
-     "confidence": 0.95
+     "confidence": 0.94
     },
     {
      "from": "yolo",
@@ -640,8 +640,8 @@
       0.7043,
       0.9207
      ],
-     "name": "truck",
-     "confidence": 0.47
+     "name": "car",
+     "confidence": 0.81
     },
     {
      "from": "yolo",
@@ -654,15 +654,15 @@
       0.9121
      ],
      "name": "truck",
-     "confidence": 0.99
+     "confidence": 0.97
     }
    ]
   },
   "f010.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 335,
-   "input_tokens": 3031,
-   "cost_usd": 0.000127302,
+   "latency_ms": 350,
+   "input_tokens": 3106,
+   "cost_usd": 0.000130452,
    "boxes": [
     {
      "from": "yolo",
@@ -675,7 +675,7 @@
       0.9362
      ],
      "name": "car",
-     "confidence": 0.99
+     "confidence": 0.97
     },
     {
      "from": "yolo",
@@ -701,7 +701,7 @@
       0.927
      ],
      "name": "car",
-     "confidence": 0.97
+     "confidence": 0.99
     },
     {
      "from": "yolo",
@@ -713,8 +713,8 @@
       0.705,
       0.9203
      ],
-     "name": "truck",
-     "confidence": 0.6
+     "name": "car",
+     "confidence": 0.81
     },
     {
      "from": "yolo",
@@ -733,9 +733,9 @@
   },
   "f011.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 385,
-   "input_tokens": 3009,
-   "cost_usd": 0.000126378,
+   "latency_ms": 658,
+   "input_tokens": 3088,
+   "cost_usd": 0.000129696,
    "boxes": [
     {
      "from": "yolo",
@@ -748,7 +748,7 @@
       0.9269
      ],
      "name": "car",
-     "confidence": 0.94
+     "confidence": 0.96
     },
     {
      "from": "yolo",
@@ -761,7 +761,7 @@
       0.9357
      ],
      "name": "car",
-     "confidence": 0.97
+     "confidence": 0.99
     },
     {
      "from": "yolo",
@@ -773,8 +773,8 @@
       0.7037,
       0.9209
      ],
-     "name": "truck",
-     "confidence": 0.65
+     "name": "car",
+     "confidence": 0.84
     },
     {
      "from": "yolo",
@@ -806,9 +806,9 @@
   },
   "f012.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 318,
-   "input_tokens": 3608,
-   "cost_usd": 0.000151536,
+   "latency_ms": 354,
+   "input_tokens": 3703,
+   "cost_usd": 0.000155526,
    "boxes": [
     {
      "from": "jev",
@@ -818,8 +818,8 @@
       0.98,
       0.78
      ],
-     "name": "truck",
-     "confidence": 0.44
+     "name": "car",
+     "confidence": 0.74
     },
     {
      "from": "yolo",
@@ -871,7 +871,7 @@
       0.9109
      ],
      "name": "truck",
-     "confidence": 0.96
+     "confidence": 0.94
     },
     {
      "from": "yolo",
@@ -883,16 +883,16 @@
       0.7053,
       0.9222
      ],
-     "name": "truck",
-     "confidence": 0.64
+     "name": "car",
+     "confidence": 0.76
     }
    ]
   },
   "f013.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 393,
-   "input_tokens": 3732,
-   "cost_usd": 0.000156744,
+   "latency_ms": 437,
+   "input_tokens": 3823,
+   "cost_usd": 0.000160566,
    "boxes": [
     {
      "from": "jev",
@@ -903,7 +903,7 @@
       0.71
      ],
      "name": "car",
-     "confidence": 0.71
+     "confidence": 0.86
     },
     {
      "from": "yolo",
@@ -929,7 +929,7 @@
       0.923
      ],
      "name": "car",
-     "confidence": 0.95
+     "confidence": 0.96
     },
     {
      "from": "yolo",
@@ -942,7 +942,7 @@
       0.9224
      ],
      "name": "car",
-     "confidence": 0.39
+     "confidence": 0.9
     },
     {
      "from": "yolo",
@@ -955,7 +955,7 @@
       0.9106
      ],
      "name": "truck",
-     "confidence": 0.99
+     "confidence": 0.97
     },
     {
      "from": "yolo",
@@ -968,15 +968,15 @@
       0.9266
      ],
      "name": "car",
-     "confidence": 0.95
+     "confidence": 0.96
     }
    ]
   },
   "f014.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 378,
-   "input_tokens": 3881,
-   "cost_usd": 0.000163002,
+   "latency_ms": 444,
+   "input_tokens": 3978,
+   "cost_usd": 0.000167076,
    "boxes": [
     {
      "from": "jev",
@@ -987,7 +987,7 @@
       0.64
      ],
      "name": "car",
-     "confidence": 0.89
+     "confidence": 0.9
     },
     {
      "from": "yolo",
@@ -1000,7 +1000,7 @@
       0.9202
      ],
      "name": "car",
-     "confidence": 0.89
+     "confidence": 0.91
     },
     {
      "from": "yolo",
@@ -1012,8 +1012,8 @@
       0.7044,
       0.9154
      ],
-     "name": "truck",
-     "confidence": 0.68
+     "name": "car",
+     "confidence": 0.8
     },
     {
      "from": "yolo",
@@ -1052,15 +1052,15 @@
       0.9255
      ],
      "name": "car",
-     "confidence": 0.95
+     "confidence": 0.97
     }
    ]
   },
   "f015.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 431,
-   "input_tokens": 3856,
-   "cost_usd": 0.000161952,
+   "latency_ms": 447,
+   "input_tokens": 3940,
+   "cost_usd": 0.00016548,
    "boxes": [
     {
      "from": "jev",
@@ -1071,7 +1071,7 @@
       0.59
      ],
      "name": "car",
-     "confidence": 0.87
+     "confidence": 0.89
     },
     {
      "from": "yolo",
@@ -1084,7 +1084,7 @@
       0.9399
      ],
      "name": "car",
-     "confidence": 0.95
+     "confidence": 0.96
     },
     {
      "from": "yolo",
@@ -1097,7 +1097,7 @@
       0.9186
      ],
      "name": "car",
-     "confidence": 0.89
+     "confidence": 0.92
     },
     {
      "from": "yolo",
@@ -1110,7 +1110,7 @@
       0.9095
      ],
      "name": "truck",
-     "confidence": 0.97
+     "confidence": 0.95
     },
     {
      "from": "yolo",
@@ -1122,8 +1122,8 @@
       0.7037,
       0.9211
      ],
-     "name": "truck",
-     "confidence": 0.39
+     "name": "car",
+     "confidence": 0.81
     },
     {
      "from": "yolo",
@@ -1136,15 +1136,15 @@
       0.9256
      ],
      "name": "car",
-     "confidence": 0.91
+     "confidence": 0.94
     }
    ]
   },
   "f016.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 451,
-   "input_tokens": 3588,
-   "cost_usd": 0.000150696,
+   "latency_ms": 348,
+   "input_tokens": 3681,
+   "cost_usd": 0.000154602,
    "boxes": [
     {
      "from": "jev",
@@ -1155,7 +1155,7 @@
       0.59
      ],
      "name": "car",
-     "confidence": 0.5
+     "confidence": 0.49
     },
     {
      "from": "yolo",
@@ -1181,7 +1181,7 @@
       0.9256
      ],
      "name": "car",
-     "confidence": 0.94
+     "confidence": 0.95
     },
     {
      "from": "yolo",
@@ -1194,7 +1194,7 @@
       0.9197
      ],
      "name": "car",
-     "confidence": 0.8
+     "confidence": 0.94
     },
     {
      "from": "yolo",
@@ -1206,8 +1206,8 @@
       0.704,
       0.9309
      ],
-     "name": "truck",
-     "confidence": 0.66
+     "name": "car",
+     "confidence": 0.71
     },
     {
      "from": "yolo",
@@ -1220,15 +1220,15 @@
       0.9085
      ],
      "name": "truck",
-     "confidence": 0.97
+     "confidence": 0.99
     }
    ]
   },
   "f017.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 500,
-   "input_tokens": 3581,
-   "cost_usd": 0.000150402,
+   "latency_ms": 359,
+   "input_tokens": 3669,
+   "cost_usd": 0.000154098,
    "boxes": [
     {
      "from": "jev",
@@ -1238,8 +1238,8 @@
       0.76,
       0.68
      ],
-     "name": "car",
-     "confidence": 0.25
+     "name": "truck",
+     "confidence": 0.3
     },
     {
      "from": "yolo",
@@ -1252,7 +1252,7 @@
       0.9438
      ],
      "name": "car",
-     "confidence": 0.97
+     "confidence": 0.96
     },
     {
      "from": "yolo",
@@ -1264,8 +1264,8 @@
       0.7046,
       0.9387
      ],
-     "name": "truck",
-     "confidence": 0.45
+     "name": "car",
+     "confidence": 0.87
     },
     {
      "from": "yolo",
@@ -1278,7 +1278,7 @@
       0.9202
      ],
      "name": "car",
-     "confidence": 0.92
+     "confidence": 0.95
     },
     {
      "from": "yolo",
@@ -1304,15 +1304,15 @@
       0.9255
      ],
      "name": "car",
-     "confidence": 0.9
+     "confidence": 0.91
     }
    ]
   },
   "f018.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 491,
-   "input_tokens": 3522,
-   "cost_usd": 0.000147924,
+   "latency_ms": 443,
+   "input_tokens": 3607,
+   "cost_usd": 0.000151494,
    "boxes": [
     {
      "from": "jev",
@@ -1323,7 +1323,7 @@
       0.51
      ],
      "name": "car",
-     "confidence": 0.31
+     "confidence": 0.36
     },
     {
      "from": "yolo",
@@ -1348,8 +1348,8 @@
       0.7043,
       0.9399
      ],
-     "name": "truck",
-     "confidence": 0.57
+     "name": "car",
+     "confidence": 0.77
     },
     {
      "from": "yolo",
@@ -1362,7 +1362,7 @@
       0.9261
      ],
      "name": "car",
-     "confidence": 0.74
+     "confidence": 0.77
     },
     {
      "from": "yolo",
@@ -1375,7 +1375,7 @@
       0.9215
      ],
      "name": "car",
-     "confidence": 0.95
+     "confidence": 0.96
     },
     {
      "from": "yolo",
@@ -1388,15 +1388,15 @@
       0.9219
      ],
      "name": "truck",
-     "confidence": 0.99
+     "confidence": 0.96
     }
    ]
   },
   "f019.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 499,
-   "input_tokens": 3436,
-   "cost_usd": 0.000144312,
+   "latency_ms": 403,
+   "input_tokens": 3522,
+   "cost_usd": 0.000147924,
    "boxes": [
     {
      "from": "jev",
@@ -1407,7 +1407,7 @@
       0.48
      ],
      "name": "not a vehicle",
-     "confidence": 0.33
+     "confidence": 0.27
     },
     {
      "from": "yolo",
@@ -1432,8 +1432,8 @@
       0.7039,
       0.9301
      ],
-     "name": "truck",
-     "confidence": 0.55
+     "name": "car",
+     "confidence": 0.91
     },
     {
      "from": "yolo",
@@ -1446,7 +1446,7 @@
       0.9275
      ],
      "name": "car",
-     "confidence": 0.9
+     "confidence": 0.95
     },
     {
      "from": "yolo",
@@ -1478,9 +1478,9 @@
   },
   "f020.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 556,
-   "input_tokens": 3513,
-   "cost_usd": 0.000147546,
+   "latency_ms": 396,
+   "input_tokens": 3597,
+   "cost_usd": 0.000151074,
    "boxes": [
     {
      "from": "jev",
@@ -1491,7 +1491,7 @@
       0.45
      ],
      "name": "car",
-     "confidence": 0.77
+     "confidence": 0.75
     },
     {
      "from": "yolo",
@@ -1504,7 +1504,7 @@
       0.9446
      ],
      "name": "car",
-     "confidence": 0.97
+     "confidence": 0.96
     },
     {
      "from": "yolo",
@@ -1516,8 +1516,8 @@
       0.7044,
       0.9303
      ],
-     "name": "truck",
-     "confidence": 0.57
+     "name": "car",
+     "confidence": 0.86
     },
     {
      "from": "yolo",
@@ -1556,15 +1556,15 @@
       0.9297
      ],
      "name": "car",
-     "confidence": 0.99
+     "confidence": 0.97
     }
    ]
   },
   "f021.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 466,
-   "input_tokens": 3788,
-   "cost_usd": 0.000159096,
+   "latency_ms": 420,
+   "input_tokens": 3872,
+   "cost_usd": 0.000162624,
    "boxes": [
     {
      "from": "jev",
@@ -1575,7 +1575,7 @@
       0.43
      ],
      "name": "car",
-     "confidence": 0.9
+     "confidence": 0.89
     },
     {
      "from": "yolo",
@@ -1588,7 +1588,7 @@
       0.9401
      ],
      "name": "car",
-     "confidence": 0.99
+     "confidence": 1
     },
     {
      "from": "yolo",
@@ -1600,8 +1600,8 @@
       0.7046,
       0.9328
      ],
-     "name": "truck",
-     "confidence": 0.52
+     "name": "car",
+     "confidence": 0.94
     },
     {
      "from": "yolo",
@@ -1646,9 +1646,9 @@
   },
   "f022.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 365,
-   "input_tokens": 3611,
-   "cost_usd": 0.000151662,
+   "latency_ms": 353,
+   "input_tokens": 3700,
+   "cost_usd": 0.0001554,
    "boxes": [
     {
      "from": "jev",
@@ -1658,8 +1658,8 @@
       0.48,
       0.44
      ],
-     "name": "truck",
-     "confidence": 0.47
+     "name": "car",
+     "confidence": 0.46
     },
     {
      "from": "yolo",
@@ -1671,8 +1671,8 @@
       0.7041,
       0.9308
      ],
-     "name": "truck",
-     "confidence": 0.62
+     "name": "car",
+     "confidence": 0.8
     },
     {
      "from": "yolo",
@@ -1685,7 +1685,7 @@
       0.9386
      ],
      "name": "car",
-     "confidence": 0.99
+     "confidence": 0.96
     },
     {
      "from": "yolo",
@@ -1698,7 +1698,7 @@
       0.9209
      ],
      "name": "truck",
-     "confidence": 0.95
+     "confidence": 0.94
     },
     {
      "from": "yolo",
@@ -1724,15 +1724,15 @@
       0.9249
      ],
      "name": "car",
-     "confidence": 0.96
+     "confidence": 0.97
     }
    ]
   },
   "f023.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 449,
-   "input_tokens": 3532,
-   "cost_usd": 0.000148344,
+   "latency_ms": 335,
+   "input_tokens": 3630,
+   "cost_usd": 0.00015246,
    "boxes": [
     {
      "from": "jev",
@@ -1743,7 +1743,7 @@
       0.49
      ],
      "name": "car",
-     "confidence": 0.34
+     "confidence": 0.41
     },
     {
      "from": "yolo",
@@ -1756,7 +1756,7 @@
       0.9357
      ],
      "name": "car",
-     "confidence": 0.97
+     "confidence": 0.96
     },
     {
      "from": "yolo",
@@ -1768,8 +1768,8 @@
       0.704,
       0.929
      ],
-     "name": "truck",
-     "confidence": 0.7
+     "name": "car",
+     "confidence": 0.85
     },
     {
      "from": "yolo",
@@ -1782,7 +1782,7 @@
       0.9214
      ],
      "name": "truck",
-     "confidence": 0.97
+     "confidence": 0.95
     },
     {
      "from": "yolo",
@@ -1814,9 +1814,9 @@
   },
   "f024.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 418,
-   "input_tokens": 3590,
-   "cost_usd": 0.00015078,
+   "latency_ms": 531,
+   "input_tokens": 3685,
+   "cost_usd": 0.00015477,
    "boxes": [
     {
      "from": "jev",
@@ -1826,8 +1826,8 @@
       0.36,
       0.5
      ],
-     "name": "truck",
-     "confidence": 0.26
+     "name": "car",
+     "confidence": 0.36
     },
     {
      "from": "yolo",
@@ -1839,8 +1839,8 @@
       0.7039,
       0.9291
      ],
-     "name": "truck",
-     "confidence": 0.75
+     "name": "car",
+     "confidence": 0.92
     },
     {
      "from": "yolo",
@@ -1879,7 +1879,7 @@
       0.9219
      ],
      "name": "truck",
-     "confidence": 0.99
+     "confidence": 0.97
     },
     {
      "from": "yolo",
@@ -1898,9 +1898,9 @@
   },
   "f025.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 416,
-   "input_tokens": 3809,
-   "cost_usd": 0.000159978,
+   "latency_ms": 533,
+   "input_tokens": 3893,
+   "cost_usd": 0.000163506,
    "boxes": [
     {
      "from": "jev",
@@ -1911,7 +1911,7 @@
       0.55
      ],
      "name": "truck",
-     "confidence": 0.56
+     "confidence": 0.46
     },
     {
      "from": "yolo",
@@ -1923,8 +1923,8 @@
       0.7044,
       0.9294
      ],
-     "name": "truck",
-     "confidence": 0.77
+     "name": "car",
+     "confidence": 0.86
     },
     {
      "from": "yolo",
@@ -1937,7 +1937,7 @@
       0.9358
      ],
      "name": "car",
-     "confidence": 1
+     "confidence": 0.99
     },
     {
      "from": "yolo",
@@ -1963,7 +1963,7 @@
       0.9229
      ],
      "name": "truck",
-     "confidence": 0.99
+     "confidence": 0.97
     },
     {
      "from": "yolo",
@@ -1976,15 +1976,15 @@
       0.9266
      ],
      "name": "car",
-     "confidence": 1
+     "confidence": 0.99
     }
    ]
   },
   "f026.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 408,
-   "input_tokens": 3887,
-   "cost_usd": 0.000163254,
+   "latency_ms": 462,
+   "input_tokens": 3980,
+   "cost_usd": 0.00016716,
    "boxes": [
     {
      "from": "jev",
@@ -1995,7 +1995,7 @@
       0.74
      ],
      "name": "car",
-     "confidence": 0.47
+     "confidence": 0.52
     },
     {
      "from": "yolo",
@@ -2007,8 +2007,8 @@
       0.7042,
       0.9292
      ],
-     "name": "truck",
-     "confidence": 0.56
+     "name": "car",
+     "confidence": 0.94
     },
     {
      "from": "yolo",
@@ -2034,7 +2034,7 @@
       0.9352
      ],
      "name": "car",
-     "confidence": 0.99
+     "confidence": 0.97
     },
     {
      "from": "yolo",
@@ -2047,7 +2047,7 @@
       0.9227
      ],
      "name": "truck",
-     "confidence": 0.97
+     "confidence": 0.96
     },
     {
      "from": "yolo",
@@ -2066,9 +2066,9 @@
   },
   "f027.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 506,
-   "input_tokens": 3691,
-   "cost_usd": 0.000155022,
+   "latency_ms": 457,
+   "input_tokens": 3784,
+   "cost_usd": 0.000158928,
    "boxes": [
     {
      "from": "jev",
@@ -2079,7 +2079,7 @@
       0.62
      ],
      "name": "car",
-     "confidence": 0.8
+     "confidence": 0.71
     },
     {
      "from": "yolo",
@@ -2091,8 +2091,8 @@
       0.704,
       0.9286
      ],
-     "name": "truck",
-     "confidence": 0.46
+     "name": "car",
+     "confidence": 0.85
     },
     {
      "from": "yolo",
@@ -2131,7 +2131,7 @@
       0.9231
      ],
      "name": "truck",
-     "confidence": 0.99
+     "confidence": 0.96
     },
     {
      "from": "yolo",
@@ -2150,9 +2150,9 @@
   },
   "f028.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 463,
-   "input_tokens": 3549,
-   "cost_usd": 0.000149058,
+   "latency_ms": 452,
+   "input_tokens": 3633,
+   "cost_usd": 0.000152586,
    "boxes": [
     {
      "from": "jev",
@@ -2175,8 +2175,8 @@
       0.7038,
       0.9281
      ],
-     "name": "truck",
-     "confidence": 0.61
+     "name": "car",
+     "confidence": 0.95
     },
     {
      "from": "yolo",
@@ -2189,7 +2189,7 @@
       0.935
      ],
      "name": "car",
-     "confidence": 1
+     "confidence": 0.99
     },
     {
      "from": "yolo",
@@ -2202,7 +2202,7 @@
       0.9224
      ],
      "name": "truck",
-     "confidence": 0.97
+     "confidence": 0.96
     },
     {
      "from": "yolo",
@@ -2234,9 +2234,9 @@
   },
   "f029.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 449,
-   "input_tokens": 3007,
-   "cost_usd": 0.000126294,
+   "latency_ms": 358,
+   "input_tokens": 3086,
+   "cost_usd": 0.000129612,
    "boxes": [
     {
      "from": "yolo",
@@ -2248,8 +2248,8 @@
       0.7037,
       0.9282
      ],
-     "name": "truck",
-     "confidence": 0.87
+     "name": "car",
+     "confidence": 0.86
     },
     {
      "from": "yolo",
@@ -2288,7 +2288,7 @@
       0.9265
      ],
      "name": "car",
-     "confidence": 0.9
+     "confidence": 0.91
     },
     {
      "from": "yolo",
@@ -2301,15 +2301,15 @@
       0.9238
      ],
      "name": "truck",
-     "confidence": 0.97
+     "confidence": 0.95
     }
    ]
   },
   "f030.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 466,
-   "input_tokens": 3003,
-   "cost_usd": 0.000126126,
+   "latency_ms": 367,
+   "input_tokens": 3087,
+   "cost_usd": 0.000129654,
    "boxes": [
     {
      "from": "yolo",
@@ -2321,8 +2321,8 @@
       0.7047,
       0.928
      ],
-     "name": "truck",
-     "confidence": 0.82
+     "name": "car",
+     "confidence": 0.94
     },
     {
      "from": "yolo",
@@ -2361,7 +2361,7 @@
       0.9235
      ],
      "name": "truck",
-     "confidence": 0.99
+     "confidence": 0.97
     },
     {
      "from": "yolo",
@@ -2374,15 +2374,15 @@
       0.9245
      ],
      "name": "car",
-     "confidence": 0.97
+     "confidence": 0.99
     }
    ]
   },
   "f031.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 421,
-   "input_tokens": 3065,
-   "cost_usd": 0.00012873,
+   "latency_ms": 397,
+   "input_tokens": 3147,
+   "cost_usd": 0.000132174,
    "boxes": [
     {
      "from": "yolo",
@@ -2394,8 +2394,8 @@
       0.7044,
       0.9277
      ],
-     "name": "truck",
-     "confidence": 0.77
+     "name": "car",
+     "confidence": 0.85
     },
     {
      "from": "yolo",
@@ -2434,7 +2434,7 @@
       0.927
      ],
      "name": "car",
-     "confidence": 0.95
+     "confidence": 0.96
     },
     {
      "from": "yolo",
@@ -2447,15 +2447,15 @@
       0.9224
      ],
      "name": "truck",
-     "confidence": 0.96
+     "confidence": 0.94
     }
    ]
   },
   "f032.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 399,
-   "input_tokens": 3140,
-   "cost_usd": 0.00013188,
+   "latency_ms": 371,
+   "input_tokens": 3210,
+   "cost_usd": 0.00013482,
    "boxes": [
     {
      "from": "yolo",
@@ -2467,8 +2467,8 @@
       0.7044,
       0.9279
      ],
-     "name": "truck",
-     "confidence": 0.64
+     "name": "car",
+     "confidence": 0.91
     },
     {
      "from": "yolo",
@@ -2494,7 +2494,7 @@
       0.9237
      ],
      "name": "truck",
-     "confidence": 0.97
+     "confidence": 0.95
     },
     {
      "from": "yolo",
@@ -2526,9 +2526,9 @@
   },
   "f033.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 320,
-   "input_tokens": 3191,
-   "cost_usd": 0.000134022,
+   "latency_ms": 364,
+   "input_tokens": 3264,
+   "cost_usd": 0.000137088,
    "boxes": [
     {
      "from": "yolo",
@@ -2540,8 +2540,8 @@
       0.706,
       0.9282
      ],
-     "name": "truck",
-     "confidence": 0.8
+     "name": "car",
+     "confidence": 0.95
     },
     {
      "from": "yolo",
@@ -2554,7 +2554,7 @@
       0.9336
      ],
      "name": "car",
-     "confidence": 0.99
+     "confidence": 1
     },
     {
      "from": "yolo",
@@ -2567,7 +2567,7 @@
       0.9234
      ],
      "name": "truck",
-     "confidence": 0.99
+     "confidence": 0.97
     },
     {
      "from": "yolo",
@@ -2593,15 +2593,15 @@
       0.9254
      ],
      "name": "car",
-     "confidence": 0.92
+     "confidence": 0.97
     }
    ]
   },
   "f034.jpg": {
    "model": "typesafe/jev-1.14-20261014",
-   "latency_ms": 352,
-   "input_tokens": 3175,
-   "cost_usd": 0.00013335,
+   "latency_ms": 556,
+   "input_tokens": 3233,
+   "cost_usd": 0.000135786,
    "boxes": [
     {
      "from": "yolo",
@@ -2613,8 +2613,8 @@
       0.7057,
       0.9278
      ],
-     "name": "truck",
-     "confidence": 0.87
+     "name": "car",
+     "confidence": 0.89
     },
     {
      "from": "yolo",
@@ -2653,7 +2653,7 @@
       0.9276
      ],
      "name": "car",
-     "confidence": 0.99
+     "confidence": 1
     },
     {
      "from": "yolo",
@@ -2666,7 +2666,7 @@
       0.925
      ],
      "name": "car",
-     "confidence": 0.77
+     "confidence": 0.96
     }
    ]
   }

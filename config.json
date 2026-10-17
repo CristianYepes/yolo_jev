@@ -56,13 +56,14 @@
     "min_side": 280,
     "instructions": "What is in {box}, a crop of one frame of a video of a car show?",
     "criteria": {
-      "car": "a car, built to carry a few people",
-      "truck": "a truck, built to carry goods",
+      "car": "a car, an SUV or a pickup: built to carry a few people",
+      "truck": "a lorry or a semi-truck: a big vehicle built to carry goods",
       "bus": "a bus, built to carry many people",
       "motorcycle": "a motorcycle",
       "not a vehicle": "no vehicle, or too little of one to tell what it is"
     },
-    "budget_usd": 0.02
+    "budget_usd": 0.02,
+    "rule_history": "The first run said only \"a car, built to carry a few people\" and \"a truck, built to carry goods\", and Jev put the Cybertruck, a pickup, under truck in 30 of 34 frames (results/jev_names_first_rule.json). Here a pickup counts as a car, so the options now say so."
   },
   "video": {
     "fps": 4,

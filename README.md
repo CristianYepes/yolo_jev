@@ -16,14 +16,14 @@ vehicle YOLO finds?
 | what YOLO26n boxes | YOLO26n calls it | Jev 1.14 calls it |
 |---|---|---|
 | the truck | bus in 31 frames and truck in 3, by its most confident box (in 11 it boxes it as both) | truck, in 34 of 34 |
-| the Cybertruck, a pickup | car | truck, in 30 of 34 |
-| the three cars | car | car, in 102 of 102 boxes |
-| the car in the air | person once, bird once | car in 12 of 17 crops, truck in 4, not a vehicle in 1 |
+| the Cybertruck, a pickup | car | car, in 34 of 34 (truck in 30 of 34 under a first rule that did not say where a pickup goes) |
+| the other three cars | car | car, in 102 of 102 boxes |
+| the car in the air | person once, bird once | car in 14 of 17 crops, truck in 2, not a vehicle in 1 |
 
 The truth (`data/truth.json`) is a label by eye for each frame. YOLO counts as finding the car when it gives a box it calls
 a vehicle that ends above the parked row. Jev is asked a Noul (is there a car in the air?) and a Box (where is it?); then
 each box is cropped from the frame and Jev is asked a Choice, what is in it, all the boxes of a frame in one request
-($0.000141 a frame). Everything the test decides is fixed in [`config.json`](config.json), and every result carries the
+($0.000144 a frame). Everything the test decides is fixed in [`config.json`](config.json), and every result carries the
 sha256 of the parts of it that it depends on. One run, one clip: read the limits at the end of the notebook.
 
 ## Run it
